@@ -30,7 +30,7 @@ This parameter simulates the technological leap from "Horse Carriages" to "High-
 
 *(Please save your simulation screenshot as `images/demo.png` and it will appear here)*
 
-![Demo Screenshot](images/demo.png)
+![Demo Screenshot](image/demo.png)
 
 > **Visual Highlight**: Observe the spreading dark brown lines (railways). This represents the physical infrastructure moat and the geometric basis of "Interior Lines."
 
@@ -81,5 +81,6 @@ About Python Strategic Lab
 We are an open-source initiative dedicated to refactoring Business Strategy Education using Computational Simulation. Our goal is to build 100 classic historical and business game theory models.
 
 Code is Strategy.
+
 
 License: MIT | Created by Python Strategic Lab
