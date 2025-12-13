@@ -1,0 +1,5 @@
+streamlit
+mesa==2.2.1
+pandas
+numpy
+matplotlib
