@@ -10,7 +10,7 @@
 > *"Who rules East Europe commands the Heartland; who rules the Heartland commands the World-Island; who rules the World-Island commands the world."*  
 > — Halford Mackinder, *The Geographical Pivot of History* (1904)
 
-**Live Demo:** [Streamlit Cloud](https://landpower.streamlit.app) · [PHSL Lab Portal](https://www.pystrategylab.com/freehistorysimulator)
+**Lab Portal:** [PHSL Free Historical Strategy Simulators](https://www.pystrategylab.com/freehistorysimulator)
 
 ---
 
@@ -119,6 +119,7 @@ Part of the **Python Historical Strategy Lab (PHSL)** computational strategy col
 | **P004** | [**P004-The-Moat-Trap**](https://github.com/pystrategylab/P004-The-Moat-Trap) | 1940 Maginot Line & Ardennes | Static Moat Trap & Dynamic Capabilities |
 | **P005** | [**Fabianism**](https://github.com/pystrategylab/Fabianism) | Second Punic War (Fabius vs. Hannibal) | Asymmetric Attrition & Disruptive Innovation |
 | **P006** | [**Gentactix**](https://github.com/pystrategylab/Gentactix) | Battle of Changping & Real GIS Maps | Multi-Model AI Wargame & Geometry Adjudication |
+| **P008** | [**P008-Ming-Silver-Crisis**](https://github.com/pystrategylab/P008-Ming-Silver-Crisis) | 1627–1644 Late Ming Silver Crisis | Deflation Death Spiral & Liquidity Crunch |
 
 ---
 
